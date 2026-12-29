@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.venv/
+Debug/
+Release/
+.metadata/
+*.elf
+*.hex
+*.bin
